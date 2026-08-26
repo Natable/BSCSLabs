@@ -10,12 +10,16 @@
     <p id = "content"> </p>
 
     <input type="text" id = "name" placeholder = "Enter your name">
-    <button onclick = "hello()">Submit</button>
+    <button onclick = "closeMessage(), hello()">Submit</button>
 
     <script>
         function hello(){
             var name = document.getElementById('name').value;
             document.getElementById('content').innerHTML = "Hello " + name;
+        }
+
+        function closeMessage(){
+            alert("Goodbye");
         }
 
     </script>
