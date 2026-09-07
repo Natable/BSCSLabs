@@ -18,6 +18,18 @@ if(!isset($_SESSION["username"])){
 <body>
     <h2>Hello <?php echo $_SESSION["username"]; ?>!</h2>
     <p>You have successfully logged in.</p>
-    <a href = "logout.php">Logout</a>
+
+    <?php 
+    $testHash = "testing";
+    echo "this is a hashed password: " . password_hash($testHash, PASSWORD_DEFAULT);
+    echo "<br>";
+    echo "this is MD5: " . md5($testHash);
+    echo "<br>";
+    echo "this is SHA1: " . sha1($testHash);
+    echo "<br>";
+    echo "this is MD5: " . sha1(md5($testHash));
+    
+    ?>
+    <br><a href = "logout.php">Logout</a>
 </body>
 </html>
