@@ -1,0 +1,35 @@
+#top{
+    text-align: center;
+    margin-top: 75px;
+}
+
+#bottom{
+    margin-top: 75px;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+#greetingButton{
+    border: 20px solid white;
+    border-radius: 10px;
+}
+
+p{
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+}
+
+body{
+    background-color: #F0F4F9;
+}

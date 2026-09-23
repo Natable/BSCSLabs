@@ -29,6 +29,7 @@ if(!isset($_SESSION["username"])){
     echo "<br>";
     echo "this is MD5: " . sha1(md5($testHash));
     
+    
     ?>
     <br><a href = "logout.php">Logout</a>
 </body>
